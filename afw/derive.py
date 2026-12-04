@@ -200,7 +200,38 @@ GROUP_LABELS = {
 }
 
 
-def foreign_flow_signal(closes, series, sid, name, table, index, scale, unit, digits, note):
+ASIA_IMPACT_WEEKS = 26
+
+
+def asia_impact(g: pd.DataFrame, per: float) -> pd.DataFrame:
+    """Weekly index return (%) per `per` units of net foreign buying, 26-week rolling slope.
+
+    The local-market counterpart of signal 6: a rising slope means the same foreign selling moves
+    the index further, i.e. domestic buyers are absorbing less. Correlation only: foreigners also
+    sell because prices fall, which biases the slope upward; weekly sums damp that a little.
+    """
+    wk = pd.DataFrame({
+        "flow": g["foreign"] / per,
+        "ret": g["close"].pct_change(fill_method=None) * 100,
+    }).dropna().resample("W-FRI").sum(min_count=1).dropna()
+    w = ASIA_IMPACT_WEEKS
+    wk["slope"] = wk["ret"].rolling(w).cov(wk["flow"]) / wk["flow"].rolling(w).var()
+    wk["corr"] = wk["ret"].rolling(w).corr(wk["flow"])
+    return wk
+
+
+def missing_flow_days(df: pd.DataFrame, index: str, window: int = 60) -> int:
+    """Local trading days (dates the index itself printed) in the last `window` with no
+    investor-flow data, so a silent source gap shows up on the card."""
+    px = store.read("prices")
+    if px.empty:
+        return 0
+    days = px.loc[px["ticker"] == index, "date"].sort_values().iloc[-window:]
+    have = set(df.dropna(subset=["foreign_net"])["date"])
+    return int(sum(d not in have for d in days))
+
+
+def foreign_flow_signal(closes, series, sid, name, table, index, scale, unit, digits, note, impact_per=1.0, impact_unit=""):
     """Foreign selling only counts as a reversal when the index fell over the same window.
 
     Domestic buyers always absorb foreign selling in aggregate (net flows sum to zero), so the
@@ -210,12 +241,24 @@ def foreign_flow_signal(closes, series, sid, name, table, index, scale, unit, di
     df = store.read(table)
     if df.empty or "foreign_net" not in df:
         return signal(sid, name, "grey", "collecting", "No data yet.", table)
+    gaps = missing_flow_days(df, index)
     df = df.dropna(subset=["foreign_net"]).set_index("date").sort_index()
     g = pd.DataFrame({k: v / scale for k, v in GROUPS_ASIA[table](df).items()})
     g["close"] = closes[index].reindex(g.index) if index in closes else np.nan
     g["f20"] = g["foreign"].rolling(20, min_periods=20).sum()
     g["r20"] = (g["close"] / g["close"].shift(20) - 1) * 100
     series[table] = columns(g, list(g.columns))
+    imp = asia_impact(g, impact_per)
+    series[f"{table}_impact"] = columns(imp, ["slope", "corr", "flow", "ret"])
+    sl = imp["slope"].dropna()
+    impact_txt = ""
+    if len(sl):
+        pctile = sl.rank(pct=True).iloc[-1] * 100
+        impact_txt = (
+            f" Price impact: {sl.iloc[-1]:+.2f}% {index} per {impact_unit} of weekly foreign net buying "
+            f"({ASIA_IMPACT_WEEKS}-week slope, {ordinal(pctile)} percentile since {sl.index[0]:%Y})."
+        )
+    gap_txt = f" {gaps} of the last 60 trading days have no flow data (source gap)." if gaps else ""
     last = g.iloc[-1]
     if math.isnan(last["f20"]) or math.isnan(last["r20"]):
         return signal(sid, name, "grey", "collecting", f"Backfilling: {len(g)} days so far.", table)
@@ -231,7 +274,7 @@ def foreign_flow_signal(closes, series, sid, name, table, index, scale, unit, di
     return signal(
         sid, name, st, v(last["f20"]),
         f"{how}. 20d foreign net {v(last['f20'])}; {index} {last['r20']:+.1f}% over the same 20 days, "
-        f"through {g.index[-1]:%d %b}. {note}",
+        f"through {g.index[-1]:%d %b}.{impact_txt}{gap_txt} {note}",
         table,
     )
 
@@ -472,10 +515,10 @@ def build() -> dict:
     # 8–9 foreign investors in the AI hardware supply chain's home markets
     signals.append(foreign_flow_signal(
         closes, series, 8, "Taiwan foreign investor flows", "twse", "TAIEX", 1e9, "bn TWD", 0,
-        "TSMC is roughly 40% of the index."))
+        "TSMC is roughly 40% of the index.", impact_per=100, impact_unit="NT$100bn"))
     signals.append(foreign_flow_signal(
         closes, series, 9, "Korea foreign investor flows", "kospi", "KOSPI", 1e12, "tn KRW", 1,
-        "Samsung Electronics and SK Hynix are roughly a third of the index."))
+        "Samsung Electronics and SK Hynix are roughly a third of the index.", impact_per=1, impact_unit="₩1tn"))
 
     # 10 yen carry: crowding in yen shorts (fuel) and the speed of any yen rally (the unwind)
     signals.append(carry_signal(cf_all, series))

@@ -157,3 +157,6 @@ td.num { text-align: right; }
 .prose li { margin-bottom: 6px; color: var(--ink-2); }
 .prose strong { color: var(--ink); }
 footer { color: var(--muted); font-size: 12px; padding: 24px 16px; text-align: center; }
+
+.downloads { margin: 4px 0 16px; padding-left: 20px; font-size: 14px; line-height: 1.7; }
+.downloads a { color: var(--series-1); }

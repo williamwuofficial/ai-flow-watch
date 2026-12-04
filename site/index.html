@@ -78,6 +78,7 @@
     <p class="sub">Net buying by investor group on the Taiwan Stock Exchange, cumulative over the selected range, with the TAIEX below. Taiwan is the AI hardware supply chain (TSMC). Every sale has a buyer, so the groups mirror each other; what matters is whether the index held up while foreigners sold. TWSE does not publish retail flows, so "retail &amp; others" is the residual.</p>
     <div class="chart" data-chart="twse_flows"></div>
     <div class="chart" data-chart="twse_index"></div>
+    <div class="chart" data-chart="twse_impact"></div>
   </section>
 
   <section class="panel" id="kospi">
@@ -85,6 +86,7 @@
     <p class="sub">Net buying by investor group on KOSPI, cumulative over the selected range, with the KOSPI below. Korea is the AI memory supply chain (Samsung Electronics, SK Hynix). Naver's data omits other corporations (including company buybacks), so that group is the residual.</p>
     <div class="chart" data-chart="kospi_flows"></div>
     <div class="chart" data-chart="kospi_index"></div>
+    <div class="chart" data-chart="kospi_impact"></div>
   </section>
 
   <section class="panel" id="carry">
@@ -118,6 +120,16 @@
     <h2>Data &amp; coverage</h2>
     <p class="sub">Flow = change in shares outstanding × NAV. "Snapshot" funds have no public history, so their record starts on the first day this site collected them. Estimated = shares implied from reported fund market cap.</p>
     <div class="table-wrap"><table id="coverage"></table></div>
+    <h3>Download the data</h3>
+    <p class="sub">Raw CSVs are refreshed daily on the repository's <code>data</code> branch. Dates are YYYY-MM-DD; flows are in local currency units as published.</p>
+    <ul class="downloads">
+      <li><a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/kospi.csv">kospi.csv</a>: KOSPI net buying by foreigners, institutions and individuals (KRW)</li>
+      <li><a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/twse.csv">twse.csv</a>: TWSE net buying by foreigners, investment trusts and all institutions (TWD)</li>
+      <li><a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/prices.csv">prices.csv</a>: daily closes for every ticker, including KOSPI and TAIEX</li>
+      <li><a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/fund_shares.csv">fund_shares.csv</a>: ETF shares outstanding and NAV</li>
+      <li><a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/cftc.csv">cftc.csv</a>, <a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/fred.csv">fred.csv</a>, <a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/z1.csv">z1.csv</a>, <a href="https://raw.githubusercontent.com/williamwuofficial/ai-flow-watch/data/raw/concentration.csv">concentration.csv</a></li>
+      <li><a href="data/dashboard.json">dashboard.json</a>: every derived series behind the charts</li>
+    </ul>
     <h3>Source health</h3>
     <div class="table-wrap"><table id="status"></table></div>
   </section>
@@ -125,7 +137,7 @@
   <section class="panel prose" id="method">
     <h2>Method &amp; caveats</h2>
     <ul>
-      <li><strong>Traffic lights.</strong> Flows: green if the 20-day sum is positive, amber if negative but the 60-day sum is still positive, red if both are negative. Ratios: green above both the 50- and 200-day averages, amber below one, red below both. Taiwan &amp; Korea: "reversing" when foreigners were net sellers over 20 days <em>and</em> the index fell over the same 20 days; "weakening" when foreigners sold but the index still rose (the selling was absorbed); "no reversal" when foreigners were net buyers. Foreign selling alone is not used, because domestic buyers always take the other side; the price they paid is the signal. Yen carry: "reversing" when USD/JPY falls 5% or more in 20 trading days; "weakening" when it falls 3–5%, or when hedge funds' net yen position is in its most-short 20% of the last 3 years; backtested 2016–2026 that read "reversing" on about 3% of days (2016, Jan 2019, Mar 2020, late 2022, Aug 2024, Apr 2025). Positioning: weekly readings during quarterly contract rolls are skipped; it counts as weak when at least 1 standard deviation below its 52-week median and falling when down at least 3 points over 4 weeks: one of those is "weakening", both is "reversing". Historically that fired "reversing" in about 14% of weeks, clustered in 2016, 2018, March 2020, 2022 and early 2025.</li>
+      <li><strong>Traffic lights.</strong> Flows: green if the 20-day sum is positive, amber if negative but the 60-day sum is still positive, red if both are negative. Ratios: green above both the 50- and 200-day averages, amber below one, red below both. Taiwan &amp; Korea: "reversing" when foreigners were net sellers over 20 days <em>and</em> the index fell over the same 20 days; "weakening" when foreigners sold but the index still rose (the selling was absorbed); "no reversal" when foreigners were net buyers. Foreign selling alone is not used, because domestic buyers always take the other side; the price they paid is the signal. The price-impact chart under each index is the 26-week slope of weekly index return on weekly foreign net buying: a rising slope means the same foreign selling moves the index further, because domestic buyers are absorbing less. It is context, not part of the traffic light, and it is biased upward because foreigners also sell when prices fall. Yen carry: "reversing" when USD/JPY falls 5% or more in 20 trading days; "weakening" when it falls 3–5%, or when hedge funds' net yen position is in its most-short 20% of the last 3 years; backtested 2016–2026 that read "reversing" on about 3% of days (2016, Jan 2019, Mar 2020, late 2022, Aug 2024, Apr 2025). Positioning: weekly readings during quarterly contract rolls are skipped; it counts as weak when at least 1 standard deviation below its 52-week median and falling when down at least 3 points over 4 weeks: one of those is "weakening", both is "reversing". Historically that fired "reversing" in about 14% of weeks, clustered in 2016, 2018, March 2020, 2022 and early 2025.</li>
       <li><strong>Creations ≠ end-investor demand day to day.</strong> Market makers create and redeem for inventory, and "heartbeat" trades around index rebalances create and redeem billions within days. Creations over 2% of assets reversed by at least 80% within five days are netted out; share splits are ignored.</li>
       <li><strong>Much passive money is invisible.</strong> 401(k) target-date funds and collective trusts don't report daily. Vanguard (VOO, VTI, VGT) publishes no daily shares outstanding, so the largest S&amp;P 500 fund is missing from daily flows.</li>
       <li><strong>Reporting lag.</strong> Shares outstanding usually reflect the previous day's orders; the impact regression shifts flows by one day.</li>

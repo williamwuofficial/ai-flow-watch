@@ -234,7 +234,13 @@
       lineChart(q(`${key}_index`), r, [{ key: "close", label: index, color: mute }], {
         fmt: (v) => v.toLocaleString(undefined, { maximumFractionDigits: 0 }), title: index, height: 180, xDomain,
       });
+      lineChart(q(`${key}_impact`), rows(S[`${key}_impact`], ["slope"]), [{ key: "slope", label: "Slope", color: c1 }], {
+        zero: true, height: 180, fmt: (v) => `${v >= 0 ? "+" : ""}${v.toFixed(2)}%`,
+        title: `Price impact: % ${index} move per ${impactUnit[key]} of weekly foreign net buying (26-week slope)`,
+        empty: "Needs 26 weeks of flow history.",
+      });
     };
+    const impactUnit = { twse: "NT$100bn", kospi: "₩1tn" };
     lineChart(q("carry_fx"), rows(S.carry, ["usdjpy"]), [{ key: "usdjpy", label: "USD/JPY", color: c1 }], {
       title: "USD/JPY (falling = stronger yen)", fmt: (v) => v.toFixed(2),
     });
