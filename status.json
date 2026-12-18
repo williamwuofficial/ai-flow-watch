@@ -1,248 +1,248 @@
 {
  "cftc:097741": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:40+00:00",
-  "last_success": "2026-12-17T17:55:40+00:00",
+  "last_attempt": "2026-12-18T17:42:37+00:00",
+  "last_success": "2026-12-18T17:42:37+00:00",
   "ok": true,
   "rows": 624
  },
  "cftc:13874A": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:38+00:00",
-  "last_success": "2026-12-17T17:55:38+00:00",
+  "last_attempt": "2026-12-18T17:42:35+00:00",
+  "last_success": "2026-12-18T17:42:35+00:00",
   "ok": true,
   "rows": 624
  },
  "cftc:209742": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:39+00:00",
-  "last_success": "2026-12-17T17:55:39+00:00",
+  "last_attempt": "2026-12-18T17:42:36+00:00",
+  "last_success": "2026-12-18T17:42:36+00:00",
   "ok": true,
   "rows": 624
  },
  "concentration:SPY": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:38+00:00",
-  "last_success": "2026-12-17T17:55:38+00:00",
+  "last_attempt": "2026-12-18T17:42:35+00:00",
+  "last_success": "2026-12-18T17:42:35+00:00",
   "ok": true,
   "rows": 1
  },
  "ecb:USDJPY": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:11+00:00",
-  "last_success": "2026-12-17T17:57:11+00:00",
+  "last_attempt": "2026-12-18T17:44:17+00:00",
+  "last_success": "2026-12-18T17:44:17+00:00",
   "ok": true,
-  "rows": 3063
+  "rows": 3064
  },
  "fred:BAMLH0A0HYM2": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:00+00:00",
-  "last_success": "2026-12-17T17:56:00+00:00",
+  "last_attempt": "2026-12-18T17:42:59+00:00",
+  "last_success": "2026-12-18T17:42:59+00:00",
   "ok": true,
   "rows": 786
  },
  "fred:BOGZ1LM563064100Q": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:29+00:00",
-  "last_success": "2026-12-17T17:57:29+00:00",
+  "last_attempt": "2026-12-18T17:44:34+00:00",
+  "last_success": "2026-12-18T17:44:34+00:00",
   "ok": true,
   "rows": 47
  },
  "fred:BOGZ1LM653064100Q": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:39+00:00",
-  "last_success": "2026-12-17T17:57:39+00:00",
+  "last_attempt": "2026-12-18T17:44:43+00:00",
+  "last_success": "2026-12-18T17:44:43+00:00",
   "ok": true,
   "rows": 47
  },
  "fred:BOGZ1LM893064105Q": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:21+00:00",
-  "last_success": "2026-12-17T17:57:21+00:00",
+  "last_attempt": "2026-12-18T17:44:26+00:00",
+  "last_success": "2026-12-18T17:44:26+00:00",
   "ok": true,
   "rows": 47
  },
  "fred:CCSA": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:27+00:00",
-  "last_success": "2026-12-17T17:56:27+00:00",
+  "last_attempt": "2026-12-18T17:43:28+00:00",
+  "last_success": "2026-12-18T17:43:28+00:00",
   "ok": true,
   "rows": 623
  },
  "fred:DGS10": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:41+00:00",
-  "last_success": "2026-12-17T17:55:41+00:00",
+  "last_attempt": "2026-12-18T17:42:38+00:00",
+  "last_success": "2026-12-18T17:42:38+00:00",
   "ok": true,
-  "rows": 2989
+  "rows": 2990
  },
  "fred:DGS2": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:49+00:00",
-  "last_success": "2026-12-17T17:55:49+00:00",
+  "last_attempt": "2026-12-18T17:42:48+00:00",
+  "last_success": "2026-12-18T17:42:48+00:00",
   "ok": true,
-  "rows": 2989
+  "rows": 2990
  },
  "fred:DTWEXBGS": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:09+00:00",
-  "last_success": "2026-12-17T17:56:09+00:00",
+  "last_attempt": "2026-12-18T17:43:07+00:00",
+  "last_success": "2026-12-18T17:43:07+00:00",
   "ok": true,
   "rows": 2978
  },
  "fred:ICSA": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:19+00:00",
-  "last_success": "2026-12-17T17:56:19+00:00",
+  "last_attempt": "2026-12-18T17:43:18+00:00",
+  "last_success": "2026-12-18T17:43:18+00:00",
   "ok": true,
   "rows": 624
  },
  "fred:LFEMTTTTKRM647S": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:02+00:00",
-  "last_success": "2026-12-17T17:57:02+00:00",
+  "last_attempt": "2026-12-18T17:44:08+00:00",
+  "last_success": "2026-12-18T17:44:08+00:00",
   "ok": true,
   "rows": 142
  },
  "fred:LRHUTTTTKRM156S": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:54+00:00",
-  "last_success": "2026-12-17T17:56:54+00:00",
+  "last_attempt": "2026-12-18T17:43:59+00:00",
+  "last_success": "2026-12-18T17:43:59+00:00",
   "ok": true,
   "rows": 142
  },
  "fred:PAYEMS": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:45+00:00",
-  "last_success": "2026-12-17T17:56:45+00:00",
+  "last_attempt": "2026-12-18T17:43:48+00:00",
+  "last_success": "2026-12-18T17:43:48+00:00",
   "ok": true,
   "rows": 143
  },
  "fred:UNRATE": {
   "error": null,
-  "last_attempt": "2026-12-17T17:56:36+00:00",
-  "last_success": "2026-12-17T17:56:36+00:00",
+  "last_attempt": "2026-12-18T17:43:37+00:00",
+  "last_success": "2026-12-18T17:43:37+00:00",
   "ok": true,
   "rows": 142
  },
  "fund:EWJ": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:37+00:00",
-  "last_success": "2026-12-17T17:55:37+00:00",
+  "last_attempt": "2026-12-18T17:42:34+00:00",
+  "last_success": "2026-12-18T17:42:34+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:EWT": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:35+00:00",
-  "last_success": "2026-12-17T17:55:35+00:00",
+  "last_attempt": "2026-12-18T17:42:33+00:00",
+  "last_success": "2026-12-18T17:42:33+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:EWY": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:36+00:00",
-  "last_success": "2026-12-17T17:55:36+00:00",
+  "last_attempt": "2026-12-18T17:42:33+00:00",
+  "last_success": "2026-12-18T17:42:33+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:IGV": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:31+00:00",
-  "last_success": "2026-12-17T17:55:31+00:00",
+  "last_attempt": "2026-12-18T17:42:28+00:00",
+  "last_success": "2026-12-18T17:42:28+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:IVV": {
   "error": null,
-  "last_attempt": "2026-12-17T17:42:50+00:00",
-  "last_success": "2026-12-17T17:42:50+00:00",
+  "last_attempt": "2026-12-18T17:27:47+00:00",
+  "last_success": "2026-12-18T17:27:47+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:QLD": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:32+00:00",
-  "last_success": "2026-12-17T17:55:32+00:00",
+  "last_attempt": "2026-12-18T17:42:29+00:00",
+  "last_success": "2026-12-18T17:42:29+00:00",
   "ok": true,
-  "rows": 5157
+  "rows": 5158
  },
  "fund:QQQ": {
   "error": "ConnectionError: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Max retries exceeded with url: /api/quote/QQQ/summary?assetclass=etf (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "last_attempt": "2026-12-17T17:42:51+00:00",
+  "last_attempt": "2026-12-18T17:27:48+00:00",
   "last_success": "2026-11-19T20:02:35+00:00",
   "ok": false,
   "rows": 1
  },
  "fund:QQQM": {
   "error": "ConnectionError: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Max retries exceeded with url: /api/quote/QQQM/summary?assetclass=etf (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "last_attempt": "2026-12-17T17:47:03+00:00",
+  "last_attempt": "2026-12-18T17:32:00+00:00",
   "last_success": "2026-11-19T20:02:39+00:00",
   "ok": false,
   "rows": 1
  },
  "fund:ROM": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:34+00:00",
-  "last_success": "2026-12-17T17:55:34+00:00",
+  "last_attempt": "2026-12-18T17:42:31+00:00",
+  "last_success": "2026-12-18T17:42:31+00:00",
   "ok": true,
-  "rows": 5004
+  "rows": 5005
  },
  "fund:SMH": {
   "error": "ConnectionError: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Max retries exceeded with url: /api/quote/SMH/summary?assetclass=etf (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)\"))",
-  "last_attempt": "2026-12-17T17:51:17+00:00",
+  "last_attempt": "2026-12-18T17:37:14+00:00",
   "last_success": "2026-11-19T20:02:41+00:00",
   "ok": false,
   "rows": 1
  },
  "fund:SOXL": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:34+00:00",
-  "last_success": "2026-12-17T17:55:34+00:00",
+  "last_attempt": "2026-12-18T17:42:32+00:00",
+  "last_success": "2026-12-18T17:42:32+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:SOXX": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:30+00:00",
-  "last_success": "2026-12-17T17:55:30+00:00",
+  "last_attempt": "2026-12-18T17:41:27+00:00",
+  "last_success": "2026-12-18T17:41:27+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:SPY": {
   "error": null,
-  "last_attempt": "2026-12-17T17:42:48+00:00",
-  "last_success": "2026-12-17T17:42:48+00:00",
+  "last_attempt": "2026-12-18T17:27:45+00:00",
+  "last_success": "2026-12-18T17:27:45+00:00",
   "ok": true,
-  "rows": 5173
+  "rows": 5174
  },
  "fund:SPYM": {
   "error": null,
-  "last_attempt": "2026-12-17T17:42:49+00:00",
-  "last_success": "2026-12-17T17:42:49+00:00",
+  "last_attempt": "2026-12-18T17:27:46+00:00",
+  "last_success": "2026-12-18T17:27:46+00:00",
   "ok": true,
-  "rows": 5243
+  "rows": 5244
  },
  "fund:TECL": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:35+00:00",
-  "last_success": "2026-12-17T17:55:35+00:00",
+  "last_attempt": "2026-12-18T17:42:32+00:00",
+  "last_success": "2026-12-18T17:42:32+00:00",
   "ok": true,
   "rows": 1
  },
  "fund:TQQQ": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:32+00:00",
-  "last_success": "2026-12-17T17:55:32+00:00",
+  "last_attempt": "2026-12-18T17:42:29+00:00",
+  "last_success": "2026-12-18T17:42:29+00:00",
   "ok": true,
-  "rows": 4240
+  "rows": 4241
  },
  "fund:USD": {
   "error": null,
-  "last_attempt": "2026-12-17T17:55:33+00:00",
-  "last_success": "2026-12-17T17:55:33+00:00",
+  "last_attempt": "2026-12-18T17:42:30+00:00",
+  "last_success": "2026-12-18T17:42:30+00:00",
   "ok": true,
-  "rows": 5004
+  "rows": 5005
  },
  "fund:VGT": {
   "error": null,
@@ -267,224 +267,224 @@
  },
  "fund:XLK": {
   "error": null,
-  "last_attempt": "2026-12-17T17:51:16+00:00",
-  "last_success": "2026-12-17T17:51:16+00:00",
+  "last_attempt": "2026-12-18T17:36:13+00:00",
+  "last_success": "2026-12-18T17:36:13+00:00",
   "ok": true,
-  "rows": 5173
+  "rows": 5174
  },
  "kospi": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:51+00:00",
-  "last_success": "2026-12-17T17:57:51+00:00",
+  "last_attempt": "2026-12-18T17:44:51+00:00",
+  "last_success": "2026-12-18T17:44:51+00:00",
   "ok": true,
-  "rows": 1
+  "rows": 0
  },
  "mof:JGB2Y": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:18+00:00",
-  "last_success": "2026-12-17T17:57:18+00:00",
+  "last_attempt": "2026-12-18T17:44:23+00:00",
+  "last_success": "2026-12-18T17:44:23+00:00",
   "ok": true,
-  "rows": 2920
+  "rows": 2921
  },
  "prices:AMD": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/AMD.json",
-  "last_attempt": "2026-12-17T17:42:35+00:00",
+  "last_attempt": "2026-12-18T17:27:32+00:00",
   "last_success": "2026-11-19T20:01:23+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:AMZN": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/AMZN.json",
-  "last_attempt": "2026-12-17T17:42:37+00:00",
+  "last_attempt": "2026-12-18T17:27:34+00:00",
   "last_success": "2026-11-19T20:01:41+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:AVGO": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/AVGO.json",
-  "last_attempt": "2026-12-17T17:42:35+00:00",
+  "last_attempt": "2026-12-18T17:27:32+00:00",
   "last_success": "2026-11-19T20:01:20+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:EWJ": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/EWJ.json",
-  "last_attempt": "2026-12-17T17:42:45+00:00",
+  "last_attempt": "2026-12-18T17:27:42+00:00",
   "last_success": "2026-11-19T20:02:26+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:EWT": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/EWT.json",
-  "last_attempt": "2026-12-17T17:42:38+00:00",
+  "last_attempt": "2026-12-18T17:27:35+00:00",
   "last_success": "2026-11-19T20:01:53+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:EWY": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/EWY.json",
-  "last_attempt": "2026-12-17T17:42:38+00:00",
+  "last_attempt": "2026-12-18T17:27:35+00:00",
   "last_success": "2026-11-19T20:01:56+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:GOOGL": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/GOOGL.json",
-  "last_attempt": "2026-12-17T17:42:36+00:00",
+  "last_attempt": "2026-12-18T17:27:33+00:00",
   "last_success": "2026-11-19T20:01:35+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:IGV": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/IGV.json",
-  "last_attempt": "2026-12-17T17:42:42+00:00",
+  "last_attempt": "2026-12-18T17:27:38+00:00",
   "last_success": "2026-11-19T20:02:10+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:IVV": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/IVV.json",
-  "last_attempt": "2026-12-17T17:42:39+00:00",
+  "last_attempt": "2026-12-18T17:27:36+00:00",
   "last_success": "2026-11-19T20:02:00+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:KOSPI": {
   "error": null,
-  "last_attempt": "2026-12-17T17:42:46+00:00",
-  "last_success": "2026-12-17T17:42:46+00:00",
+  "last_attempt": "2026-12-18T17:27:43+00:00",
+  "last_success": "2026-12-18T17:27:43+00:00",
   "ok": true,
   "rows": 800
  },
  "prices:META": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/META.json",
-  "last_attempt": "2026-12-17T17:42:37+00:00",
+  "last_attempt": "2026-12-18T17:27:34+00:00",
   "last_success": "2026-11-19T20:01:46+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:MSFT": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/MSFT.json",
-  "last_attempt": "2026-12-17T17:42:34+00:00",
+  "last_attempt": "2026-12-18T17:27:31+00:00",
   "last_success": "2026-11-19T20:01:13+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:NVDA": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/NVDA.json",
-  "last_attempt": "2026-12-17T17:42:34+00:00",
+  "last_attempt": "2026-12-18T17:27:31+00:00",
   "last_success": "2026-11-19T20:01:09+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:QLD": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/QLD.json",
-  "last_attempt": "2026-12-17T17:42:43+00:00",
+  "last_attempt": "2026-12-18T17:27:39+00:00",
   "last_success": "2026-11-19T20:02:15+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:QQEW": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/QQEW.json",
-  "last_attempt": "2026-12-17T17:42:32+00:00",
+  "last_attempt": "2026-12-18T17:27:29+00:00",
   "last_success": "2026-11-19T20:01:03+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:QQQ": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/QQQ.json",
-  "last_attempt": "2026-12-17T17:42:32+00:00",
+  "last_attempt": "2026-12-18T17:27:29+00:00",
   "last_success": "2026-11-19T20:01:01+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:QQQM": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/QQQM.json",
-  "last_attempt": "2026-12-17T17:42:40+00:00",
+  "last_attempt": "2026-12-18T17:27:37+00:00",
   "last_success": "2026-11-19T20:02:03+00:00",
   "ok": false,
   "rows": 1556
  },
  "prices:ROM": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/ROM.json",
-  "last_attempt": "2026-12-17T17:42:44+00:00",
+  "last_attempt": "2026-12-18T17:27:41+00:00",
   "last_success": "2026-11-19T20:02:21+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:RSP": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/RSP.json",
-  "last_attempt": "2026-12-17T17:42:31+00:00",
+  "last_attempt": "2026-12-18T17:27:28+00:00",
   "last_success": "2026-11-19T20:00:57+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:SMH": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/SMH.json",
-  "last_attempt": "2026-12-17T17:42:33+00:00",
+  "last_attempt": "2026-12-18T17:27:30+00:00",
   "last_success": "2026-11-19T20:01:07+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:SOXL": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/SOXL.json",
-  "last_attempt": "2026-12-17T17:42:44+00:00",
+  "last_attempt": "2026-12-18T17:27:41+00:00",
   "last_success": "2026-11-19T20:02:22+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:SOXX": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/SOXX.json",
-  "last_attempt": "2026-12-17T17:42:41+00:00",
+  "last_attempt": "2026-12-18T17:27:38+00:00",
   "last_success": "2026-11-19T20:02:07+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:SPY": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/SPY.json",
-  "last_attempt": "2026-12-17T17:42:31+00:00",
+  "last_attempt": "2026-12-18T17:27:28+00:00",
   "last_success": "2026-11-19T20:00:54+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:SPYM": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/SPYM.json",
-  "last_attempt": "2026-12-17T17:42:39+00:00",
+  "last_attempt": "2026-12-18T17:27:36+00:00",
   "last_success": "2026-11-19T20:01:59+00:00",
   "ok": false,
   "rows": 2310
  },
  "prices:TAIEX": {
   "error": null,
-  "last_attempt": "2026-12-17T17:42:47+00:00",
-  "last_success": "2026-12-17T17:42:47+00:00",
+  "last_attempt": "2026-12-18T17:27:44+00:00",
+  "last_success": "2026-12-18T17:27:44+00:00",
   "ok": true,
-  "rows": 13
+  "rows": 14
  },
  "prices:TECL": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/TECL.json",
-  "last_attempt": "2026-12-17T17:42:45+00:00",
+  "last_attempt": "2026-12-18T17:27:42+00:00",
   "last_success": "2026-11-19T20:02:25+00:00",
   "ok": false,
   "rows": 3012
  },
  "prices:TQQQ": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/TQQQ.json",
-  "last_attempt": "2026-12-17T17:42:42+00:00",
+  "last_attempt": "2026-12-18T17:27:39+00:00",
   "last_success": "2026-11-19T20:02:11+00:00",
   "ok": false,
   "rows": 3011
  },
  "prices:TSM": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/TSM.json",
-  "last_attempt": "2026-12-17T17:42:36+00:00",
+  "last_attempt": "2026-12-18T17:27:33+00:00",
   "last_success": "2026-11-19T20:01:28+00:00",
   "ok": false,
   "rows": 3013
  },
  "prices:USD": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/USD.json",
-  "last_attempt": "2026-12-17T17:42:43+00:00",
+  "last_attempt": "2026-12-18T17:27:40+00:00",
   "last_success": "2026-11-19T20:02:19+00:00",
   "ok": false,
   "rows": 3012
@@ -512,16 +512,16 @@
  },
  "prices:XLK": {
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/charts/historical/XLK.json",
-  "last_attempt": "2026-12-17T17:42:40+00:00",
+  "last_attempt": "2026-12-18T17:27:37+00:00",
   "last_success": "2026-11-19T20:02:06+00:00",
   "ok": false,
   "rows": 3012
  },
  "twse": {
   "error": null,
-  "last_attempt": "2026-12-17T17:57:49+00:00",
-  "last_success": "2026-12-17T17:57:49+00:00",
+  "last_attempt": "2026-12-18T17:44:51+00:00",
+  "last_success": "2026-12-18T17:44:51+00:00",
   "ok": true,
-  "rows": 1
+  "rows": 0
  }
 }
